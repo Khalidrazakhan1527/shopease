@@ -1,0 +1,84 @@
+k#root {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: #111827;
+  padding: 18px 0;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #d1d5db;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-btn,
+.register-btn {
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.login-btn {
+  color: white;
+  border: 1px solid #4b5563;
+}
+
+.register-btn {
+  background: white;
+  color: #111827;
+  font-weight: 600;
+}
+
+.home {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.home p {
+  font-size: 18px;
+  color: #6b7280;
+}
